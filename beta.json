@@ -1,11 +1,11 @@
 {
-  "version": "0.2.2-beta",
-  "notes": "Your name in the profile (Settings › #theme), Nitwaks spelled right everywhere",
-  "pub_date": "2026-11-28T07:22:13Z",
+  "version": "0.2.3-beta",
+  "notes": "Closing NFT's window now quits the whole app (the overlay used to stay open)",
+  "pub_date": "2026-11-28T08:14:29Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUVowRURzTEJhTzU3bnNHOFZ4bDdlYWF2N3RTZk5Vd29tM2ovVkNBSCtzeDRxeEpUOFhMaGNJSHRESWwrbWh2WGk5L1VEV2xuZWpRbWpmMFh3TitGS0g2NjU4SGFOc2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODUwNTI3CWZpbGU6TkZUXzAuMi4yLWJldGFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4yLWJldGEKcUUydzJTN0RneVNISXhaVWxHelhKenJPMiswakZZa2tabU0ya01PMk11YWNoNFl1a2ZsMEJnSjBGQ3BaN1ZuUHRjSTROS090VFBLelQvSzNNVGZyQUE9PQo=",
-      "url": "https://github.com/Nitwaks/NFT-Releases/releases/download/v0.2.2-beta/NFT_0.2.2-beta_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUVowRURzTEJhT3lZOU1VNEJVVlVDemNGUEN3MGdCV1BEcllYb1ZQZjRybUV2UEE0dytJdTJVcHBaVk9lT1pjTG1FSk9aTk45TXY5cWJkOU5RYVBwTDRjTENtRzAvc0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODUzNjU4CWZpbGU6TkZUXzAuMi4zLWJldGFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4zLWJldGEKQy96VGRqMENGOFBPSllDekxRMVVwWnZQYThZdTRZNGV5WDFlZ2pqT1Nyd2RtMHYzTU1sZ0JRL0p3YXAvQXpWbkViMUZUd2owQkh2a0Y4TmxqNXFZQ2c9PQo=",
+      "url": "https://github.com/Nitwaks/NFT-Releases/releases/download/v0.2.3-beta/NFT_0.2.3-beta_x64-setup.exe"
     }
   }
 }
