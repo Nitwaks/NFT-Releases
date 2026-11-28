@@ -1,11 +1,11 @@
 {
-  "version": "0.2.11-beta",
-  "notes": "Black Fairy: slot ends when the dagger covers one; knife mask",
-  "pub_date": "2026-11-28T20:24:30Z",
+  "version": "0.2.12-beta",
+  "notes": "Soul Judgement: follow the slider past artifacts; never give up early",
+  "pub_date": "2026-11-28T20:35:28Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUVowRURzTEJhTzBCRHk2dzlFalErKzF1UFpsQ1FDK0ZiOTdyRmp3MnNOZy9XYXlFSDhrMmh5TjlJUTFIbnFXcnlBcVdLTzhBRjladjg4akp6dTF3QjJRMVlXVmplTkFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODk3NDYzCWZpbGU6TkZUXzAuMi4xMS1iZXRhX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTEtYmV0YQpYQ2RqMlUzWkd0QVRZK3NJdHVTbG1WeFZGRk8yK2hwN21yTGNFdjdwY3ZqMFZ6MmhxWkYwdmpMWFpvMDU2ak5FMzFRY08yZlVqUGdTS1FSd0Y3dE9Bdz09Cg==",
-      "url": "https://github.com/Nitwaks/NFT-Releases/releases/download/v0.2.11-beta/NFT_0.2.11-beta_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUVowRURzTEJhTyt5YWxtWkhGV2RCUjdvUUpBMmZxeXpsS1JUWWVQWUY0aUgwdzJVaDNzd201cUZqMUV1ZWFKTWJ3RUQwYXNTZ1EvZjcrTnB2M3FWbitvWHg0YzkydmdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODk4MTIxCWZpbGU6TkZUXzAuMi4xMi1iZXRhX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTItYmV0YQpzSVl2enVVeGI5bUVUOFhkaVBSNjRmS3JIbUNENnlBbmNwT2k4TzZtMUl2YUFmc1dRSm5vWk5GV3FscEE3VWhvWDkzNUZRRWh3U05ueEd5eEJVcE1Ddz09Cg==",
+      "url": "https://github.com/Nitwaks/NFT-Releases/releases/download/v0.2.12-beta/NFT_0.2.12-beta_x64-setup.exe"
     }
   }
 }
