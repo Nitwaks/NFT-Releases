@@ -1,4 +1,4 @@
-# NFT – Nitwak's Fisching Tool
+# NFT – Nitwaks' Fisching Tool
 
 An auto-fishing macro for **Fisch** on Roblox. It watches the game's screen
 and plays for you: cast, shake, reel, repeat. It never touches the game's
@@ -31,11 +31,11 @@ Supported so far: normal rods, Tryhard Rod, Lullaby, Stellarwave Melody.
 ## Beta
 
 Want the newest versions before everyone else? **Settings › #updates →
-Beta**. They can have bugs: tell Nitwak what breaks.
+Beta**. They can have bugs: tell Nitwaks what breaks.
 
 ## Something's wrong?
 
-Send Nitwak:
+Send Nitwaks:
 
 - what happened, and which rod you had;
 - the newest files in `%LOCALAPPDATA%\NFT\recordings\_debug\reels`
