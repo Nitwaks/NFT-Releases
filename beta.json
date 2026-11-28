@@ -1,11 +1,11 @@
 {
-  "version": "0.2.3-beta",
-  "notes": "Closing NFT's window now quits the whole app (the overlay used to stay open)",
-  "pub_date": "2026-11-28T08:14:29Z",
+  "version": "0.2.4-beta",
+  "notes": "Find the reel and the held rod in dark scenes",
+  "pub_date": "2026-11-28T09:16:50Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUVowRURzTEJhT3lZOU1VNEJVVlVDemNGUEN3MGdCV1BEcllYb1ZQZjRybUV2UEE0dytJdTJVcHBaVk9lT1pjTG1FSk9aTk45TXY5cWJkOU5RYVBwTDRjTENtRzAvc0FjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODUzNjU4CWZpbGU6TkZUXzAuMi4zLWJldGFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4zLWJldGEKQy96VGRqMENGOFBPSllDekxRMVVwWnZQYThZdTRZNGV5WDFlZ2pqT1Nyd2RtMHYzTU1sZ0JRL0p3YXAvQXpWbkViMUZUd2owQkh2a0Y4TmxqNXFZQ2c9PQo=",
-      "url": "https://github.com/Nitwaks/NFT-Releases/releases/download/v0.2.3-beta/NFT_0.2.3-beta_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUVowRURzTEJhT3pkKzZJRlByVEJBRmUyTzdYdjczaC9uYXpJcGNOK21pM0hza2kxelJHNEVvdGFLcDI5U3E1b0p3R2pmS1l3QWVoNlQwZlQwVWsxaWtraVZYRGtydEFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODU3NDAzCWZpbGU6TkZUXzAuMi40LWJldGFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi40LWJldGEKc1ZlZERoTEcrMXcxUFhWcys4YnlpRWlhSXVxdHBuQjhEdExXc1NqdDAwaHZwWGdCME0yblNsNGc3SzZaUWJFRXdDRVlhellFYmhob0d0cU9GN1ZlQXc9PQo=",
+      "url": "https://github.com/Nitwaks/NFT-Releases/releases/download/v0.2.4-beta/NFT_0.2.4-beta_x64-setup.exe"
     }
   }
 }
