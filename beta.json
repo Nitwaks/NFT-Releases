@@ -1,11 +1,11 @@
 {
-  "version": "0.2.8-beta",
-  "notes": "Rod in hand under bright sky; Black Fairy bar width and Judgement timing",
-  "pub_date": "2026-11-28T19:09:57Z",
+  "version": "0.2.9-beta",
+  "notes": "Black Fairy: keep the guitar when it sits at another height",
+  "pub_date": "2026-11-28T19:53:46Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUVowRURzTEJhTzdZUWMzKzUzQWRGdkZkLzQ4YU02bDcxK3pFQm1FQzM0SmlaSnNCc3plTi9rYjhCU1hsa1VXZlpDMGpUMDVzYXNkWGVENTEwSFVsN3dUaStBcTBmWWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODkyOTkwCWZpbGU6TkZUXzAuMi44LWJldGFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi44LWJldGEKOWRPRjJENnNFY09iZCtwS2lRR3F5NWo1eHc5dm9nQmFDU0hoRFdic2dzTzZsQXd6Umt6cHRXMHhDeTMwU01iQmhEYTJidFY2NFl0bmd3SWNyZ1N0Qnc9PQo=",
-      "url": "https://github.com/Nitwaks/NFT-Releases/releases/download/v0.2.8-beta/NFT_0.2.8-beta_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUVowRURzTEJhTzQrNHZkQkpxb0F5S2NWbmpXMkZkNlBDOVRNSU1nbXNwbnQreVJ2K0ZwZGc3dzJGbGNNZG5qaVVYNE5EclNtdGg0QWQ5NzlSRnBsd095SlBrWWlRK3dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODk1NjIwCWZpbGU6TkZUXzAuMi45LWJldGFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi45LWJldGEKRFRjSHZ4cUdPa3pBZ25CdTJWd3J5TTF1YTZCdCtPcENnbzlrYTg5aUFZbnRKcWJiWUhVZVhjRDdDS3lXWFpjbE1DeXczU1BnNEN4WmpkbFZ0TnpTQXc9PQo=",
+      "url": "https://github.com/Nitwaks/NFT-Releases/releases/download/v0.2.9-beta/NFT_0.2.9-beta_x64-setup.exe"
     }
   }
 }
