@@ -1,11 +1,11 @@
 {
-  "version": "0.2.4-beta",
-  "notes": "Find the reel and the held rod in dark scenes",
-  "pub_date": "2026-11-28T09:16:50Z",
+  "version": "0.2.5-beta",
+  "notes": "Stellarwave at night and at 1080p; take the rod out when the hotbar is hidden",
+  "pub_date": "2026-11-28T09:56:01Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUVowRURzTEJhT3pkKzZJRlByVEJBRmUyTzdYdjczaC9uYXpJcGNOK21pM0hza2kxelJHNEVvdGFLcDI5U3E1b0p3R2pmS1l3QWVoNlQwZlQwVWsxaWtraVZYRGtydEFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODU3NDAzCWZpbGU6TkZUXzAuMi40LWJldGFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi40LWJldGEKc1ZlZERoTEcrMXcxUFhWcys4YnlpRWlhSXVxdHBuQjhEdExXc1NqdDAwaHZwWGdCME0yblNsNGc3SzZaUWJFRXdDRVlhellFYmhob0d0cU9GN1ZlQXc9PQo=",
-      "url": "https://github.com/Nitwaks/NFT-Releases/releases/download/v0.2.4-beta/NFT_0.2.4-beta_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUVowRURzTEJhTzA1K2hxcy8rNTIrVTlsNDBqQzV3KzJyRlllNlByb0Y5TVFNdXdBSWxmRDNZUmF1aWpkQmdaNGVBTk5wODBLb0Q4UUhrWW5oUTJZWDNqa0pBUkRsUlFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODU5NzU0CWZpbGU6TkZUXzAuMi41LWJldGFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi41LWJldGEKc2xaNC9UOXg0T3A1VzNVbWFXZHFtcWg3dDliSnNQQUR2bGZyK2p5QXo1aUZIMXd3dFJLbXdKMWYrczdncFJ2ZkRHN1E0cEF5WjJ4MFdQNkZhUUlKQVE9PQo=",
+      "url": "https://github.com/Nitwaks/NFT-Releases/releases/download/v0.2.5-beta/NFT_0.2.5-beta_x64-setup.exe"
     }
   }
 }
