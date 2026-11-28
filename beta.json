@@ -1,11 +1,11 @@
 {
-  "version": "0.2.5-beta",
-  "notes": "Stellarwave at night and at 1080p; take the rod out when the hotbar is hidden",
-  "pub_date": "2026-11-28T09:56:01Z",
+  "version": "0.2.6-beta",
+  "notes": "Find the hotbar at any window size or HUD scale",
+  "pub_date": "2026-11-28T10:21:11Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUVowRURzTEJhTzA1K2hxcy8rNTIrVTlsNDBqQzV3KzJyRlllNlByb0Y5TVFNdXdBSWxmRDNZUmF1aWpkQmdaNGVBTk5wODBLb0Q4UUhrWW5oUTJZWDNqa0pBUkRsUlFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODU5NzU0CWZpbGU6TkZUXzAuMi41LWJldGFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi41LWJldGEKc2xaNC9UOXg0T3A1VzNVbWFXZHFtcWg3dDliSnNQQUR2bGZyK2p5QXo1aUZIMXd3dFJLbXdKMWYrczdncFJ2ZkRHN1E0cEF5WjJ4MFdQNkZhUUlKQVE9PQo=",
-      "url": "https://github.com/Nitwaks/NFT-Releases/releases/download/v0.2.5-beta/NFT_0.2.5-beta_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUVowRURzTEJhTzdQejV6MGdHY0h5amxDMmF3VTFsK0w4cldhdlFpOVozdUhuTE5ua1djM1JBWUc1bUlXR2FMWFo3bTVYNUtaQUZ0Q1RFZ3ZSam1lekZqTlkvdzVUVVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODYxMjY0CWZpbGU6TkZUXzAuMi42LWJldGFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi42LWJldGEKaEswZVVLSi9YaWx0VGZFUTJMdFROZlhBSWE2azZvZFNGaWxHenkvRWFTbnhFNElaOWx6T1lQM0ZlclRUQmlsa0gyZFJVR1NETnJIS0hoU2dpZ0pLRFE9PQo=",
+      "url": "https://github.com/Nitwaks/NFT-Releases/releases/download/v0.2.6-beta/NFT_0.2.6-beta_x64-setup.exe"
     }
   }
 }
