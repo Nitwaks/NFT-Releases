@@ -1,11 +1,11 @@
 {
-  "version": "0.2.6-beta",
-  "notes": "Find the hotbar at any window size or HUD scale",
-  "pub_date": "2026-11-28T10:21:11Z",
+  "version": "0.2.7-beta",
+  "notes": "Black Fairy: guitar reel and Soul Judgement",
+  "pub_date": "2026-11-28T10:57:34Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUVowRURzTEJhTzdQejV6MGdHY0h5amxDMmF3VTFsK0w4cldhdlFpOVozdUhuTE5ua1djM1JBWUc1bUlXR2FMWFo3bTVYNUtaQUZ0Q1RFZ3ZSam1lekZqTlkvdzVUVVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODYxMjY0CWZpbGU6TkZUXzAuMi42LWJldGFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi42LWJldGEKaEswZVVLSi9YaWx0VGZFUTJMdFROZlhBSWE2azZvZFNGaWxHenkvRWFTbnhFNElaOWx6T1lQM0ZlclRUQmlsa0gyZFJVR1NETnJIS0hoU2dpZ0pLRFE9PQo=",
-      "url": "https://github.com/Nitwaks/NFT-Releases/releases/download/v0.2.6-beta/NFT_0.2.6-beta_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUVowRURzTEJhTzJ5clhscURnZjQ0WHN0TjdXRGRKTXAxRlY2NUtqUDVPZlZHV0ZSL1pXVVJGL3Rlc1FETzNERk9yeEFCRjN3RlNuSkl6R0Z2OGl5YUt6OXNHOW1OWndRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODYzNDQ4CWZpbGU6TkZUXzAuMi43LWJldGFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi43LWJldGEKOVdpRWtzZ09XTG5LN05yRzNCMGg4aGZXWVZaWTNDTUowTzVMN3FjSFdncnh2ZmdUNHdueGhrcHo2UXBvNXpuL2tPZitTZzIyYldTc0FEeEMreVgzRFE9PQo=",
+      "url": "https://github.com/Nitwaks/NFT-Releases/releases/download/v0.2.7-beta/NFT_0.2.7-beta_x64-setup.exe"
     }
   }
 }
