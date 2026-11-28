@@ -1,11 +1,11 @@
 {
-  "version": "0.2.9-beta",
-  "notes": "Black Fairy: keep the guitar when it sits at another height",
-  "pub_date": "2026-11-28T19:53:46Z",
+  "version": "0.2.10-beta",
+  "notes": "Soul Judgement: survive one-frame glitches; log a trace of each",
+  "pub_date": "2026-11-28T20:03:47Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUVowRURzTEJhTzQrNHZkQkpxb0F5S2NWbmpXMkZkNlBDOVRNSU1nbXNwbnQreVJ2K0ZwZGc3dzJGbGNNZG5qaVVYNE5EclNtdGg0QWQ5NzlSRnBsd095SlBrWWlRK3dFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODk1NjIwCWZpbGU6TkZUXzAuMi45LWJldGFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi45LWJldGEKRFRjSHZ4cUdPa3pBZ25CdTJWd3J5TTF1YTZCdCtPcENnbzlrYTg5aUFZbnRKcWJiWUhVZVhjRDdDS3lXWFpjbE1DeXczU1BnNEN4WmpkbFZ0TnpTQXc9PQo=",
-      "url": "https://github.com/Nitwaks/NFT-Releases/releases/download/v0.2.9-beta/NFT_0.2.9-beta_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUVowRURzTEJhTzJpeEhOQ0tWOVFmNUN3YWJ2REY4R3F6MGhHL1IvRXFaV05zZnBPc1BuNFVlTTBsYlBWSE1LbkVZOEs2YVNyTnJVcXd1eHVRSFMrN3djVXg1MWhYdWdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODk2MjIwCWZpbGU6TkZUXzAuMi4xMC1iZXRhX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTAtYmV0YQpsV1Jmb1VnVWhkSmhNQ2tTc3EweGZOLzB6NitBbEpDQSszcVF2Ylo0bU91VGh5Q3ZYOU55R01sQjkxNVorbUpES1lKTjF5cGNkSFpINlk3K3hHcTJCZz09Cg==",
+      "url": "https://github.com/Nitwaks/NFT-Releases/releases/download/v0.2.10-beta/NFT_0.2.10-beta_x64-setup.exe"
     }
   }
 }
