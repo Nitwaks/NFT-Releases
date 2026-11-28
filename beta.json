@@ -1,11 +1,11 @@
 {
-  "version": "0.2.1-beta",
-  "notes": "First beta for testers: installer, auto-updates (stable/beta), Tryhard, Lullaby and Stellarwave Melody support",
-  "pub_date": "2026-11-28T07:11:19Z",
+  "version": "0.2.2-beta",
+  "notes": "Your name in the profile (Settings › #theme), Nitwaks spelled right everywhere",
+  "pub_date": "2026-11-28T07:22:13Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUVowRURzTEJhTzc2aytSdGRoU1NZY01PV1paNXR1RXJ3MnBnbmxHQk1SRStjWGNUNjg0V0Z6d0pNZ2V6bFM2a1lOcUw4WFd3czVxSzNXamJ0K3NseEQwbEtHQ0VGTEFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODQ5ODcyCWZpbGU6TkZUXzAuMi4xLWJldGFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4xLWJldGEKcWNuY05SSzFmdDVpQjBMeGZxNjRReThVT1RCd3plWjJmRW9XVm9ycThxWDVOK1Y1eXYzcGN2S2szM2krbE10aFk5alRJbDJDdkdxTlRyS0xvTUI2QWc9PQo=",
-      "url": "https://github.com/Nitwaks/NFT-Releases/releases/download/v0.2.1-beta/NFT_0.2.1-beta_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUVowRURzTEJhTzU3bnNHOFZ4bDdlYWF2N3RTZk5Vd29tM2ovVkNBSCtzeDRxeEpUOFhMaGNJSHRESWwrbWh2WGk5L1VEV2xuZWpRbWpmMFh3TitGS0g2NjU4SGFOc2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1ODUwNTI3CWZpbGU6TkZUXzAuMi4yLWJldGFfeDY0LXNldHVwLmV4ZQl2ZXJzaW9uOjAuMi4yLWJldGEKcUUydzJTN0RneVNISXhaVWxHelhKenJPMiswakZZa2tabU0ya01PMk11YWNoNFl1a2ZsMEJnSjBGQ3BaN1ZuUHRjSTROS090VFBLelQvSzNNVGZyQUE9PQo=",
+      "url": "https://github.com/Nitwaks/NFT-Releases/releases/download/v0.2.2-beta/NFT_0.2.2-beta_x64-setup.exe"
     }
   }
 }
