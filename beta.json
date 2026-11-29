@@ -1,11 +1,11 @@
 {
-  "version": "0.2.14-beta",
-  "notes": "Help page, bug reports, log files, first-launch guide",
-  "pub_date": "2026-11-29T09:41:50Z",
+  "version": "0.2.15-beta",
+  "notes": "Reel: hold still over a wobbling fish (bars >= 30%)",
+  "pub_date": "2026-11-29T10:31:29Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUVowRURzTEJhT3dBYkVHMnA4UXJKRlRVbHkwZkM5bUtKR1hzQytsL1E4aEVQb0t2VjBVeGkxM1JtZVVzNllJUFV5S0ErWi8reER3a3RlTHZZN3lQRzhZaEtyWWUzQkFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQ1MzAyCWZpbGU6TkZUXzAuMi4xNC1iZXRhX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTQtYmV0YQpMVmRlMzd5bERqS0FiUWxlYWs2WEdBLzJ0a1pjd1VYc2lQY2w2c0FDS3pFdlFlUWtrcUtJSWt6Ymd2RE1kempjWkhVcm9OU2R2dU9Wc1N1ZTMyR0NBdz09Cg==",
-      "url": "https://github.com/Nitwaks/NFT-Releases/releases/download/v0.2.14-beta/NFT_0.2.14-beta_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUVowRURzTEJhT3lhc0dZZnJ3cDl6Y0d2MkFLeWVPbVhyMXJPUVhidGxtVG5JZmtQZk9IMEZ0T1Y0cE9xMitXbTVmMVRwdHBUOEV0VmE2NDFMUWlRM3lYbzJ4Ty9XdXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQ4MjgyCWZpbGU6TkZUXzAuMi4xNS1iZXRhX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTUtYmV0YQpPTzE4WUtPcEhnSTZhTlNaRXZCbVJHeGtyUm5YaTgxMWNKS2ZiVUFpYjYwcVZad3FOcG90OXhmQW01MVlnVVFZNVd6dHE5N2hzcDhrQTBtUVl4WlpDZz09Cg==",
+      "url": "https://github.com/Nitwaks/NFT-Releases/releases/download/v0.2.15-beta/NFT_0.2.15-beta_x64-setup.exe"
     }
   }
 }
