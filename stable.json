@@ -1,0 +1,11 @@
+{
+  "version": "0.2.13",
+  "notes": "Soul Judgement: follow the slider past artifacts; never give up early",
+  "pub_date": "2026-11-29T08:06:57Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUVowRURzTEJhTzU4YTRyZDl6NWpKMndIOWIyQ1hNQlJ1ZXBUZXdaenVkYU5jUDhkSzR1ZEgrUjVKVGY1RW1oSWlqbjN3VS9lKzFFT2dhWStIVEZYcnFiR01PSmFvRndVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTM5NjA5CWZpbGU6TkZUXzAuMi4xM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjEzCnlUKzZRU0JBUW16bko5eWpHK1QvYTNVUWRRVkNYZ1cxd005L3ZlSWRKVkxoK0Rmb3RBVUtPWTRqaXRhM2E3WG5DUjNmTC9HOXlEcHlBcEgwcU9aOENnPT0K",
+      "url": "https://github.com/Nitwaks/NFT-Releases/releases/download/v0.2.13/NFT_0.2.13_x64-setup.exe"
+    }
+  }
+}
