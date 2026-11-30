@@ -1,11 +1,11 @@
 {
-  "version": "0.2.15-beta",
-  "notes": "Reel: hold still over a wobbling fish (bars >= 30%)",
-  "pub_date": "2026-11-29T10:31:29Z",
+  "version": "0.2.16-beta",
+  "notes": "Small windows: Black Fairy and the normal reel scale with the window",
+  "pub_date": "2026-11-30T01:41:23Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUVowRURzTEJhT3lhc0dZZnJ3cDl6Y0d2MkFLeWVPbVhyMXJPUVhidGxtVG5JZmtQZk9IMEZ0T1Y0cE9xMitXbTVmMVRwdHBUOEV0VmE2NDFMUWlRM3lYbzJ4Ty9XdXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1OTQ4MjgyCWZpbGU6TkZUXzAuMi4xNS1iZXRhX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTUtYmV0YQpPTzE4WUtPcEhnSTZhTlNaRXZCbVJHeGtyUm5YaTgxMWNKS2ZiVUFpYjYwcVZad3FOcG90OXhmQW01MVlnVVFZNVd6dHE5N2hzcDhrQTBtUVl4WlpDZz09Cg==",
-      "url": "https://github.com/Nitwaks/NFT-Releases/releases/download/v0.2.15-beta/NFT_0.2.15-beta_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUVowRURzTEJhT3k3Y253emZRcXRKQm1DQ3Q2RGZ5K1UwbjNWT1BMbnpBVjJhWUZOSjFKQW5DTDZuMkg0WlkzZU9JcUw4eklnWWdmUE9rV0k5RG9FZ0FPNWYrUTJDd0FVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MDAyODc0CWZpbGU6TkZUXzAuMi4xNi1iZXRhX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTYtYmV0YQorR0YxclNxalFHenJyZTlNLzhoM2hMeE50K0ZEd1RuYnhzQlpxZUNnbXczNTVockZvdmozUzlzd2RsUVJTZDNTZDdUeUdYNnI1QmVTNDQ1NHNwTFZDUT09Cg==",
+      "url": "https://github.com/Nitwaks/NFT-Releases/releases/download/v0.2.16-beta/NFT_0.2.16-beta_x64-setup.exe"
     }
   }
 }
