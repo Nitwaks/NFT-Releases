@@ -1,11 +1,11 @@
 {
-  "version": "0.2.17-beta",
+  "version": "0.2.18",
   "notes": "Halibut Harpoon (tier 3) and reel skins",
-  "pub_date": "2026-12-02T12:31:00Z",
+  "pub_date": "2026-12-06T10:16:26Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUVowRURzTEJhTzBJZXRGb3RHMjFJQVFQdlVSellEQ2hscUlYWUxwUnZML0NZelh4U3JVSE9rbzdSZkNQWTFZRDNNWXdyMEJTalpiazhaTTNNbkRYNmlwQVRhWERyNEFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MjE0NjUyCWZpbGU6TkZUXzAuMi4xNy1iZXRhX3g2NC1zZXR1cC5leGUJdmVyc2lvbjowLjIuMTctYmV0YQpEUVFTQUNDb1JtRGlscHgyaWppajV3N0xla2R2WWJXR3dUQW5mYlFYSTZhdEdaUTlsMTRsb0JGTm9tdzdFUTVBU1lTZkxnVWFNU2xBNUExWi9BaGxCUT09Cg==",
-      "url": "https://github.com/Nitwaks/NFT-Releases/releases/download/v0.2.17-beta/NFT_0.2.17-beta_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUUVowRURzTEJhTzRMMTlVWkFsYjAyOEplajRJcUcvaHh0bnFpN2ZGaHpYdzA3eGc1cmdGeTR0Nzc2UXkwME5kKzIxaEFQRjZHVlhLanprNlJTbnVRU3hEZ2hDSHA1K0FrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NTUyMTc5CWZpbGU6TkZUXzAuMi4xOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4yLjE4Cm5RUm10Z3Jwb2FqYTIveGs5eURqRm9uT2k4UVN0bi9mMTFpeE9XcThTaHdUM2RtTytTbVd6NkFuYTZMN240R01hY2JkUFRzUlk5M3NsakI0b1JxaUJBPT0K",
+      "url": "https://github.com/Nitwaks/NFT-Releases/releases/download/v0.2.18/NFT_0.2.18_x64-setup.exe"
     }
   }
 }
